@@ -1,0 +1,64 @@
+@media (max-width: 1100px) {
+  .nav-wrap { grid-template-columns: 210px 1fr 70px; }
+  .main-nav { gap:18px; }
+  .nav-reserve { display:none; }
+  .dishes-grid { grid-template-columns:repeat(2,1fr); }
+  .footer-grid { grid-template-columns:1.4fr .7fr 1fr; }
+  .footer-grid > div:last-child { grid-column:1/-1; }
+}
+@media (max-width: 768px) {
+  .announcement { height:24px; font-size:7px; letter-spacing:2.5px; }
+  .announcement::before,.announcement::after { width:18px; margin:0 8px; }
+  .site-header { top:24px; height:68px; }
+  .nav-wrap { grid-template-columns:1fr auto; padding:0 20px; }
+  .brand-mark { width:38px;height:38px;font-size:16px; }
+  .brand-mark::after { width:32px;height:32px; }
+  .brand-name { font-size:20px;letter-spacing:4px; }
+  .cart-icon { display:none; }
+  .menu-toggle { display:block; }
+  .main-nav {
+    position:fixed; inset:92px 0 0 0; background:#101010;
+    flex-direction:column; justify-content:flex-start; align-items:center;
+    gap:0; padding-top:45px; transform:translateX(100%);
+    transition:.35s ease;
+  }
+  .main-nav.open { transform:translateX(0); }
+  .main-nav a { font-size:12px; padding:16px 20px; }
+  .main-nav a::after { bottom:10px; }
+  .hero { height:660px; min-height:620px; }
+  .hero-content { margin-top:25px; }
+  .hero h1 { font-size:58px; line-height:.88; letter-spacing:-2px; }
+  .hero h1 em { margin-top:10px; }
+  .hero-subtitle { margin:30px auto 28px; font-size:15px; max-width:330px; }
+  .hero-buttons { flex-direction:column; align-items:center; }
+  .hero-buttons .btn { width:210px; }
+  .scroll-line { display:none; }
+  .section { padding:75px 0; }
+  .container-wide { padding:0 20px; }
+  .section-title { font-size:47px; }
+  .philosophy-grid,.experience-grid,.detail-grid { grid-template-columns:1fr; gap:45px; }
+  .philosophy-images { height:430px; }
+  .philosophy-images .main-img { height:370px; }
+  .philosophy-images .small-img { width:42%; height:150px; right:-5px; }
+  .dishes-grid { grid-template-columns:1fr; }
+  .dish-image { height:330px; }
+  .experience-grid { min-height:0; }
+  .experience-image { min-height:350px; }
+  .experience-copy { padding:65px 20px; }
+  .chefs-grid,.testimonial-grid { grid-template-columns:1fr; }
+  .chef-card img { height:480px; }
+  .gallery-grid { grid-template-columns:1fr 1fr; grid-auto-rows:220px; }
+  .gallery-item:nth-child(1) { grid-row:span 1; }
+  .gallery-item:nth-child(4) { grid-column:span 1; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+  .footer-grid > div:last-child { grid-column:1/-1; }
+  .footer-bottom { flex-direction:column; gap:10px; }
+  .inner-hero { height:350px; min-height:350px; }
+  .inner-hero h1 { font-size:52px; }
+  .form-shell { padding:28px 20px; }
+  .menu-row { grid-template-columns:80px 1fr auto; gap:14px; }
+  .menu-row img { height:80px; }
+  .menu-row h3 { font-size:21px; }
+  .detail-image { height:430px; }
+  .detail-copy h1 { font-size:52px; }
+}
